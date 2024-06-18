@@ -1,1 +1,0 @@
-Given that the Netgear WNR614 N300 router has reached its End of Service, it is recommended to replace the router with a model that is actively supported and maintained by the manufacturer. In the interim, users should apply the mitigations outlined above to secure their networks against potential exploits.
