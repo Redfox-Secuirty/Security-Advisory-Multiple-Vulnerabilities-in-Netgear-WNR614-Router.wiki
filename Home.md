@@ -6,6 +6,6 @@ Our security analysis has uncovered **multiple vulnerabilities** in the **Netgea
 
 ![image](https://github.com/Redfox-Secuirty/Security-Advisory-Multiple-Vulnerabilities-in-Netgear-WNR614-Router/assets/173128884/4dd8f69c-a422-4181-89fd-712f3f8827df)
 
-**Affected Version **
+## **Affected Version**
 
 The router variant impacted is the **Netgear WNR614 JNR1010V2 N300**, with the firmware iteration **V1.1.0.54_1.0.1.**
