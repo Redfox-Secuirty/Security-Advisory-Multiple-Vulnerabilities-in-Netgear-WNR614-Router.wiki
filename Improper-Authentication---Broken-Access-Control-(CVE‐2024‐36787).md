@@ -12,9 +12,14 @@ Poor authentication protocols allowing insecure passwords pose a severe threat t
 > * Use strong, complex passwords and change them regularly. 
 > * Establish network segmentation to separate your router from vital systems. 
 
- 
-
-POC: 
- 
-
+## **POC:** 
 The Netgear WNR614 router’s weak authentication, allowing Base64 credential cracking, poses a serious security risk. 
+
+![image](https://github.com/Redfox-Secuirty/Security-Advisory-Multiple-Vulnerabilities-in-Netgear-WNR614-Router/assets/173128884/76e94924-f91d-4a71-a7c9-2641a4de9d01)
+
+`Figure: Improper Authentication` 
+
+![image](https://github.com/Redfox-Secuirty/Security-Advisory-Multiple-Vulnerabilities-in-Netgear-WNR614-Router/assets/173128884/d88cf444-ccb2-459c-8b83-ab3be00bf32d)
+
+
+`Figure: Broken Access Control` 
