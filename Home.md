@@ -8,4 +8,4 @@ Our security analysis has uncovered **multiple vulnerabilities** in the **Netgea
 
 **Affected Version **
 
-The router variant impacted is the **Netgear WNR614 JNR1010V2 N300**, with the firmware iteration **V1.1.0.54_1.0.1. **
+The router variant impacted is the **Netgear WNR614 JNR1010V2 N300**, with the firmware iteration **V1.1.0.54_1.0.1.**
